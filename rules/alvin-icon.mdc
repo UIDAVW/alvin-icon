@@ -1,0 +1,38 @@
+---
+description: Alvin Icon 图标集使用规则（公司自有图标库）
+globs:
+alwaysApply: true
+---
+
+# 图标使用规则
+
+本项目所有图标统一使用 **Alvin Icon** 图标集（291 个图标 / 412 个可引用名字）。
+**禁止**使用 Lucide、Element Plus、Ant Design、Font Awesome 等默认图标替代。
+
+## 硬性规则
+
+1. **禁止编造图标名。** 名字必须来自 MCP 工具 `search_icons` / `list_icons` 的返回结果。
+2. 取图标一律用 `get_icon`，`color` 保持默认 `currentColor`，让图标跟随文字颜色。
+3. 不要改 `viewBox`，不要给 path 加固定色值，不要把 SVG 转成 base64。
+4. 搜不到时先换同义词再搜一次（如「密码」→「锁」→「安全」）；仍然没有就告诉用户缺这个图标，**不要用别的图标库顶上**。
+
+## 标准流程
+
+```
+1. search_icons("密码")        → 拿到名字，如 lock-outlined
+2. get_icon("password")         → 拿到 SVG（password 是 lock-outlined 的别名）
+3. 把返回的 SVG 内联进组件
+```
+
+## 尺寸
+
+默认 24px。小号 16px、大号 32px。线条图标不要低于 16px，否则会糊。
+
+## 别名
+
+`password`＝`lock-outlined`，`delete`＝`delete-outlined`，`back`＝`left-outlined`，
+`settings`＝`settings-outlined`。完整别名表见 `dist/icons.json` 的 `aliases` 字段。
+
+## 数据来源
+
+`icons.json` 由 iconfont 项目导出后自动构建，`lastModified` 字段是版本时间戳。

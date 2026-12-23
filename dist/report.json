@@ -1,0 +1,27 @@
+{
+  "prefix": "alvin",
+  "source": "iconfont 项目「LLM-friendly-icon」(id 5258356)",
+  "parsedSymbols": 291,
+  "builtIcons": 291,
+  "glyphsInMeta": 291,
+  "viewBoxVariants": [
+    "1024x1024",
+    "1097x1024",
+    "1028x1024",
+    "1029x1024",
+    "2034x1024",
+    "1228x1024",
+    "1088x1024",
+    "1045x1024",
+    "1086x1024",
+    "1033x1024",
+    "1111x1024"
+  ],
+  "multiColorIcons": [
+    "google-chrome",
+    "excel-spreadsheet-outlined"
+  ],
+  "avgBodyBytes": 1067,
+  "iconsJsonKB": 322,
+  "problems": []
+}

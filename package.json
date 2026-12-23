@@ -1,0 +1,33 @@
+{
+  "name": "alvin-icon",
+  "version": "1.0.0",
+  "description": "Alvin Icon —— 291 个设计系统图标，单色可换色，带中英关键词与别名，供 AI 编程与前端直接调用",
+  "type": "module",
+  "license": "UNLICENSED",
+  "bin": {
+    "alvin-icon": "mcp/server.mjs",
+    "alvin-icon-mcp": "mcp/server.mjs"
+  },
+  "files": [
+    "dist",
+    "mcp",
+    "rules",
+    "index.html",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node tools/build-icons.mjs . && node tools/build-keywords.mjs . && node tools/build-preview.mjs",
+    "check": "node tools/selfcheck.mjs",
+    "init": "node mcp/server.mjs init"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "icons",
+    "iconfont",
+    "iconify",
+    "mcp",
+    "design-system"
+  ]
+}

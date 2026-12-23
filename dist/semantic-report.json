@@ -1,0 +1,823 @@
+{
+  "canonicalIcons": 291,
+  "aliases": 121,
+  "totalResolvable": 412,
+  "iconsWithKeyword": 291,
+  "avgKeywords": 4.43,
+  "problems": [],
+  "warnings": [],
+  "aliasKeywords": {
+    "password": [
+      "锁定",
+      "lock",
+      "密码",
+      "锁",
+      "安全",
+      "隐私",
+      "权限",
+      "登录"
+    ],
+    "passcode": [
+      "锁定",
+      "lock",
+      "密码",
+      "锁",
+      "安全",
+      "隐私",
+      "权限",
+      "登录"
+    ],
+    "security": [
+      "锁定",
+      "lock",
+      "密码",
+      "锁",
+      "安全",
+      "隐私",
+      "权限",
+      "登录"
+    ],
+    "privacy": [
+      "锁定",
+      "lock",
+      "密码",
+      "锁",
+      "安全",
+      "隐私",
+      "权限",
+      "登录"
+    ],
+    "key-lock": [
+      "锁定",
+      "lock",
+      "密码",
+      "锁",
+      "安全",
+      "隐私",
+      "权限",
+      "登录"
+    ],
+    "lock-open": [
+      "解锁",
+      "unlock",
+      "开锁",
+      "免密",
+      "解密"
+    ],
+    "decrypt": [
+      "解锁",
+      "unlock",
+      "开锁",
+      "免密",
+      "解密"
+    ],
+    "arrow-back": [
+      "左箭头",
+      "arrow left",
+      "arrowleft",
+      "arrow",
+      "left",
+      "返回",
+      "上一页",
+      "后退"
+    ],
+    "arrow-forward": [
+      "右箭头",
+      "arrow right",
+      "arrowright",
+      "arrow",
+      "right",
+      "前进",
+      "下一页",
+      "进入"
+    ],
+    "back": [
+      "左箭头",
+      "left"
+    ],
+    "next": [
+      "右箭头",
+      "right"
+    ],
+    "prev": [
+      "左箭头",
+      "left"
+    ],
+    "ok": [
+      "对号",
+      "check",
+      "勾选",
+      "确认",
+      "完成",
+      "选中"
+    ],
+    "confirm": [
+      "对号",
+      "check",
+      "勾选",
+      "确认",
+      "完成",
+      "选中"
+    ],
+    "checkmark": [
+      "对号",
+      "check",
+      "勾选",
+      "确认",
+      "完成",
+      "选中"
+    ],
+    "done": [
+      "对号",
+      "check",
+      "勾选",
+      "确认",
+      "完成",
+      "选中"
+    ],
+    "cancel": [
+      "关",
+      "close",
+      "关闭",
+      "取消",
+      "叉号"
+    ],
+    "dismiss": [
+      "关",
+      "close",
+      "关闭",
+      "取消",
+      "叉号"
+    ],
+    "x": [
+      "关",
+      "close",
+      "关闭",
+      "取消",
+      "叉号"
+    ],
+    "add": [
+      "新增",
+      "plus",
+      "添加",
+      "创建",
+      "加号"
+    ],
+    "create": [
+      "新增",
+      "plus",
+      "添加",
+      "创建",
+      "加号"
+    ],
+    "new": [
+      "新增",
+      "plus",
+      "添加",
+      "创建",
+      "加号"
+    ],
+    "remove": [
+      "删除",
+      "delete",
+      "移除",
+      "清空"
+    ],
+    "trash": [
+      "删除",
+      "delete",
+      "移除",
+      "清空"
+    ],
+    "bin": [
+      "删除",
+      "delete",
+      "移除",
+      "清空"
+    ],
+    "modify": [
+      "编辑",
+      "edit",
+      "修改",
+      "重命名"
+    ],
+    "pencil": [
+      "编辑",
+      "edit",
+      "修改",
+      "重命名"
+    ],
+    "write": [
+      "编辑",
+      "edit",
+      "修改",
+      "重命名"
+    ],
+    "find": [
+      "搜索",
+      "search",
+      "查找",
+      "检索",
+      "查询"
+    ],
+    "query": [
+      "搜索",
+      "search",
+      "查找",
+      "检索",
+      "查询"
+    ],
+    "lookup": [
+      "搜索",
+      "search",
+      "查找",
+      "检索",
+      "查询"
+    ],
+    "config": [
+      "设置",
+      "settings",
+      "配置",
+      "参数",
+      "偏好"
+    ],
+    "gear": [
+      "设置",
+      "settings",
+      "配置",
+      "参数",
+      "偏好"
+    ],
+    "preferences": [
+      "设置",
+      "settings",
+      "配置",
+      "参数",
+      "偏好"
+    ],
+    "setup": [
+      "设置",
+      "settings",
+      "配置",
+      "参数",
+      "偏好"
+    ],
+    "person": [
+      "用户",
+      "user",
+      "个人",
+      "账号",
+      "头像",
+      "成员"
+    ],
+    "account": [
+      "用户",
+      "user",
+      "个人",
+      "账号",
+      "头像",
+      "成员"
+    ],
+    "profile": [
+      "用户",
+      "user",
+      "个人",
+      "账号",
+      "头像",
+      "成员"
+    ],
+    "avatar": [
+      "用户",
+      "user",
+      "个人",
+      "账号",
+      "头像",
+      "成员"
+    ],
+    "team": [
+      "用户群",
+      "user group",
+      "usergroup",
+      "user",
+      "group",
+      "用户组",
+      "团队",
+      "成员",
+      "群组"
+    ],
+    "members": [
+      "用户群",
+      "user group",
+      "usergroup",
+      "user",
+      "group",
+      "用户组",
+      "团队",
+      "成员",
+      "群组"
+    ],
+    "staff": [
+      "用户群",
+      "user group",
+      "usergroup",
+      "user",
+      "group",
+      "用户组",
+      "团队",
+      "成员",
+      "群组"
+    ],
+    "index": [
+      "主页",
+      "home",
+      "首页",
+      "概览"
+    ],
+    "bell": [
+      "通知",
+      "notification",
+      "消息",
+      "提醒",
+      "铃铛"
+    ],
+    "notice": [
+      "通知",
+      "notification",
+      "消息",
+      "提醒",
+      "铃铛"
+    ],
+    "warning": [
+      "告警",
+      "alert",
+      "警告",
+      "警示",
+      "危险",
+      "注意"
+    ],
+    "danger": [
+      "告警",
+      "alert",
+      "警告",
+      "警示",
+      "危险",
+      "注意"
+    ],
+    "exclamation": [
+      "告警",
+      "alert",
+      "警告",
+      "警示",
+      "危险",
+      "注意"
+    ],
+    "fail": [
+      "error",
+      "错误",
+      "失败",
+      "异常"
+    ],
+    "pass": [
+      "成功-面性",
+      "success",
+      "成功",
+      "完成",
+      "通过"
+    ],
+    "correct": [
+      "成功-面性",
+      "success",
+      "成功",
+      "完成",
+      "通过"
+    ],
+    "reload": [
+      "刷新",
+      "refresh",
+      "重载",
+      "同步"
+    ],
+    "sync": [
+      "刷新",
+      "refresh",
+      "重载",
+      "同步"
+    ],
+    "duplicate": [
+      "复制",
+      "copy",
+      "拷贝",
+      "克隆"
+    ],
+    "clone": [
+      "复制",
+      "copy",
+      "拷贝",
+      "克隆"
+    ],
+    "url": [
+      "链接直达",
+      "link",
+      "链接",
+      "网址",
+      "跳转"
+    ],
+    "hyperlink": [
+      "链接直达",
+      "link",
+      "链接",
+      "网址",
+      "跳转"
+    ],
+    "date": [
+      "日历",
+      "calendar",
+      "日期",
+      "排期",
+      "计划"
+    ],
+    "schedule": [
+      "日历",
+      "calendar",
+      "日期",
+      "排期",
+      "计划"
+    ],
+    "time": [
+      "闹钟",
+      "clock",
+      "时间",
+      "时钟",
+      "历史"
+    ],
+    "file": [
+      "单据",
+      "document",
+      "文档",
+      "文件",
+      "文本"
+    ],
+    "doc": [
+      "单据",
+      "document",
+      "文档",
+      "文件",
+      "文本"
+    ],
+    "dir": [
+      "文件夹-关",
+      "folder close",
+      "folderclose",
+      "folder",
+      "close",
+      "文件夹",
+      "目录",
+      "收起"
+    ],
+    "directory": [
+      "文件夹-关",
+      "folder close",
+      "folderclose",
+      "folder",
+      "close",
+      "文件夹",
+      "目录",
+      "收起"
+    ],
+    "photo": [
+      "图片",
+      "picture",
+      "图像",
+      "照片"
+    ],
+    "img": [
+      "图片",
+      "picture",
+      "图像",
+      "照片"
+    ],
+    "movie": [
+      "画面填充",
+      "video fill",
+      "videofill",
+      "video",
+      "fill",
+      "视频",
+      "播放视频",
+      "影片"
+    ],
+    "film": [
+      "画面填充",
+      "video fill",
+      "videofill",
+      "video",
+      "fill",
+      "视频",
+      "播放视频",
+      "影片"
+    ],
+    "microphone": [
+      "麦克风",
+      "mic"
+    ],
+    "sign-out": [
+      "退出登录",
+      "logout"
+    ],
+    "save": [
+      "下载",
+      "download",
+      "导出",
+      "保存到本地"
+    ],
+    "dots": [
+      "更多",
+      "more",
+      "省略号",
+      "展开菜单"
+    ],
+    "ellipsis": [
+      "更多",
+      "more",
+      "省略号",
+      "展开菜单"
+    ],
+    "fold": [
+      "收起",
+      "collapse",
+      "折叠"
+    ],
+    "unfold": [
+      "展开",
+      "expand",
+      "放大"
+    ],
+    "eye": [
+      "显示",
+      "show",
+      "可见",
+      "眼睛"
+    ],
+    "view": [
+      "显示",
+      "show",
+      "可见",
+      "眼睛"
+    ],
+    "eye-off": [
+      "隐藏",
+      "hide",
+      "不可见",
+      "遮挡"
+    ],
+    "star": [
+      "未收藏",
+      "favorite",
+      "收藏",
+      "关注",
+      "星标"
+    ],
+    "collect": [
+      "未收藏",
+      "favorite",
+      "收藏",
+      "关注",
+      "星标"
+    ],
+    "label": [
+      "标签",
+      "tag",
+      "标记"
+    ],
+    "recent": [
+      "历史",
+      "history",
+      "历史记录",
+      "最近访问"
+    ],
+    "question": [
+      "问号",
+      "help circle",
+      "helpcircle",
+      "help",
+      "circle",
+      "帮助",
+      "疑问",
+      "常见问题"
+    ],
+    "faq": [
+      "问号",
+      "help circle",
+      "helpcircle",
+      "help",
+      "circle",
+      "帮助",
+      "疑问",
+      "常见问题"
+    ],
+    "tip": [
+      "关于",
+      "info",
+      "信息",
+      "提示",
+      "说明"
+    ],
+    "analytics": [
+      "占比",
+      "pie chart",
+      "piechart",
+      "pie",
+      "chart",
+      "饼图",
+      "图表",
+      "统计"
+    ],
+    "statistics": [
+      "占比",
+      "pie chart",
+      "piechart",
+      "pie",
+      "chart",
+      "饼图",
+      "图表",
+      "统计"
+    ],
+    "list": [
+      "列表视图",
+      "list view",
+      "listview",
+      "list",
+      "view"
+    ],
+    "move": [
+      "拖拽",
+      "drag",
+      "拖动",
+      "移动"
+    ],
+    "sort": [
+      "拖拽",
+      "drag sort",
+      "dragsort",
+      "drag",
+      "sort",
+      "拖拽排序",
+      "调整顺序"
+    ],
+    "order-by": [
+      "拖拽",
+      "drag sort",
+      "dragsort",
+      "drag",
+      "sort",
+      "拖拽排序",
+      "调整顺序"
+    ],
+    "filter": [
+      "筛选条件",
+      "filte",
+      "筛选",
+      "过滤",
+      "漏斗"
+    ],
+    "funnel": [
+      "筛选条件",
+      "filte",
+      "筛选",
+      "过滤",
+      "漏斗"
+    ],
+    "full-screen": [
+      "全屏",
+      "full scren",
+      "fullscren",
+      "full",
+      "scren"
+    ],
+    "cube": [
+      "cube魔方",
+      "cubemofang"
+    ],
+    "direction": [
+      "direction方向",
+      "directionfangxiang"
+    ],
+    "hexagon": [
+      "hexagon六边形",
+      "hexagonliubianxing"
+    ],
+    "link-2": [
+      "连接",
+      "linkl"
+    ],
+    "list-2": [
+      "列表",
+      "listl"
+    ],
+    "mindmap": [
+      "mindmap脑图",
+      "mindmapnaotu"
+    ],
+    "mind-map": [
+      "mindmap脑图",
+      "mindmapnaotu"
+    ],
+    "unbound": [
+      "notbond未绑定",
+      "notbondweibangding"
+    ],
+    "not-bound": [
+      "notbond未绑定",
+      "notbondweibangding"
+    ],
+    "ops": [
+      "ops运维",
+      "opsyunwei"
+    ],
+    "maintenance": [
+      "ops运维",
+      "opsyunwei"
+    ],
+    "rise": [
+      "rise上涨",
+      "riseshangzhang"
+    ],
+    "increase": [
+      "rise上涨",
+      "riseshangzhang"
+    ],
+    "up-trend": [
+      "rise上涨",
+      "riseshangzhang"
+    ],
+    "rotate": [
+      "rotate旋转",
+      "rotatexuanzhuan"
+    ],
+    "search-2": [
+      "search搜索-1",
+      "searchsousuo 1",
+      "searchsousuo1",
+      "searchsousuo",
+      "1"
+    ],
+    "stopwatch": [
+      "stopwatch秒表",
+      "stopwatchmiaobiao"
+    ],
+    "upload-local": [
+      "upload本地上传",
+      "uploadbendishangchuan"
+    ],
+    "current": [
+      "电流",
+      "currenct"
+    ],
+    "electric-current": [
+      "电流",
+      "currenct"
+    ],
+    "split-screen-16": [
+      "十六分屏",
+      "split sreen 16",
+      "splitsreen16",
+      "split",
+      "sreen",
+      "16"
+    ],
+    "screenshot-2": [
+      "截图",
+      "sreenshot"
+    ],
+    "information": [
+      "信息",
+      "infomation"
+    ],
+    "information-filled": [
+      "提示信息-面性",
+      "infomation"
+    ],
+    "detail-info": [
+      "详情信息",
+      "detail infomation",
+      "detailinfomation",
+      "detail",
+      "infomation"
+    ],
+    "picture-fail": [
+      "无目标",
+      "picutre no object",
+      "picutrenoobject",
+      "picutre",
+      "no",
+      "object"
+    ],
+    "picture-success": [
+      "图片成功",
+      "picutre success",
+      "picutresuccess",
+      "picutre",
+      "success"
+    ]
+  }
+}
