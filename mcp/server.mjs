@@ -43,23 +43,26 @@ async function loadData(force = false) {
   let d = tryFile(LOCAL_FILE);
   if (d) { cache = { data: d, at: now, source: 'local-file' }; return d; }
 
-  // 2) 远程（多源依次尝试，带时间戳绕缓存）
+  // 2) 远程（多源 ×2 轮，带时间戳绕缓存）
   const urls = REMOTE_URLS.length
     ? REMOTE_URLS
     : (REPO ? CDN_ORDER.map(t => t.replace('{repo}', REPO)) : []);
 
-  for (const base of urls) {
-    try {
-      const url = base + (base.includes('?') ? '&' : '?') + 't=' + now;
-      const res = await fetch(url, { signal: AbortSignal.timeout(6000) });
-      if (res.ok) {
-        d = await res.json();
-        if (d && d.icons) {
-          cache = { data: d, at: now, source: new URL(base).host };
-          return d;
+  for (let round = 0; round < 2; round++) {
+    for (const base of urls) {
+      try {
+        const url = base + (base.includes('?') ? '&' : '?') + 't=' + now + '&r=' + round;
+        const res = await fetch(url, { signal: AbortSignal.timeout(8000) });
+        if (res.ok) {
+          d = await res.json();
+          if (d && d.icons) {
+            cache = { data: d, at: now, source: new URL(base).host };
+            return d;
+          }
         }
-      }
-    } catch { /* 下一个源 */ }
+      } catch { /* 下一个源 */ }
+    }
+    if (urls.length) await new Promise(r => setTimeout(r, 500));
   }
 
   // 3) 内置兜底

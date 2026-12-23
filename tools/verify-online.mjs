@@ -26,12 +26,20 @@ const local = JSON.parse(fs.readFileSync(LOCAL, 'utf8'));
 const localNames = Object.keys(local.icons).length;
 const localAliases = Object.keys(local.aliases || {}).length;
 
-// ---------- 1) 四条公网通道逐个实测 ----------
+// ---------- 1) 四条公网通道逐个实测（每条试 2 次，抵消瞬断噪音） ----------
 let reachable = [];
+const fetchRetry = async (u, tries = 2) => {
+  let last;
+  for (let i = 0; i < tries; i++) {
+    try { return await fetch(u, { signal: AbortSignal.timeout(25000) }); }
+    catch (e) { last = e; if (i + 1 < tries) await new Promise(r => setTimeout(r, 800)); }
+  }
+  throw last;
+};
 for (const u of urls) {
   const t0 = Date.now();
   try {
-    const res = await fetch(u, { signal: AbortSignal.timeout(25000) });
+    const res = await fetchRetry(u);
     const ms = Date.now() - t0;
     if (!res.ok) { rec(false, `公网可达 ${new URL(u).host}`, `HTTP ${res.status}`); continue; }
     const text = await res.text();
