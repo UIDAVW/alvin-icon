@@ -4,6 +4,8 @@ Alvin 的设计系统图标库。**291 个图标，412 个可引用名字（含�
 
 不是让你下载文件的——是让 AI 能直接调用的。同事配一次，以后你改图标，他们那边自动就是最新的。
 
+> **想自己从 iconfont 的 zip 包开始，一步步搭出这套东西？** 看 **[搭建手册](docs/搭建手册.md)**——含全部踩坑记录和验收标准。
+
 ---
 
 ## 同事怎么用（三选一）
@@ -84,7 +86,7 @@ git add -A && git commit -m "update icons" && git push
 ## 目录
 
 ```
-dist/icons.json        291 个图标 + 121 个别名（IconifyJSON 格式，322KB）
+dist/icons.json        291 个图标 + 121 个别名（IconifyJSON 格式，345KB）
 dist/keywords.json     每个图标的中英关键词表
 dist/svg/*.svg         291 个独立 SVG（可单独下载/拖进 Figma）
 mcp/server.mjs         MCP 服务，零依赖
