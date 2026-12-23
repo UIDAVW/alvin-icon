@@ -1,0 +1,16 @@
+{
+  "icons": 36,
+  "aliases": 62,
+  "categories": {
+    "basic": 9,
+    "device": 8,
+    "ai": 7,
+    "surveillance": 5,
+    "media": 3,
+    "data": 4
+  },
+  "avgKeywords": 7.31,
+  "legacyMapped": 14,
+  "legacyUnmapped": 277,
+  "problems": []
+}

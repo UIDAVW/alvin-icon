@@ -1,0 +1,1244 @@
+{
+  "at": "2026-12-23T06:09:13.423Z",
+  "total": 202,
+  "miss": 89,
+  "weak": 22,
+  "report": {
+    "基础操作": [
+      {
+        "q": "新增",
+        "score": 95,
+        "who": "plus-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "编辑",
+        "score": 95,
+        "who": "edit-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "删除",
+        "score": 95,
+        "who": "delete-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "复制",
+        "score": 95,
+        "who": "copy-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "粘贴",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "剪切",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "撤销",
+        "score": 95,
+        "who": "undo-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "重做",
+        "score": 95,
+        "who": "redo-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "保存",
+        "score": 50,
+        "who": "download-outlined",
+        "level": "弱"
+      },
+      {
+        "q": "下载",
+        "score": 95,
+        "who": "download-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "上传",
+        "score": 95,
+        "who": "upload-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "导出",
+        "score": 95,
+        "who": "export-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "导入",
+        "score": 95,
+        "who": "upload-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "打印",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "分享",
+        "score": 95,
+        "who": "share-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "刷新",
+        "score": 95,
+        "who": "refresh-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "同步",
+        "score": 95,
+        "who": "refresh-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "重置",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "搜索",
+        "score": 95,
+        "who": "search-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "筛选",
+        "score": 95,
+        "who": "filte-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "排序",
+        "score": 50,
+        "who": "list-order-outlined",
+        "level": "弱"
+      },
+      {
+        "q": "全选",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "清空",
+        "score": 95,
+        "who": "delete-outlined",
+        "level": "OK"
+      }
+    ],
+    "导航": [
+      {
+        "q": "返回",
+        "score": 95,
+        "who": "arrow-left-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "前进",
+        "score": 95,
+        "who": "arrow-right-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "上一页",
+        "score": 95,
+        "who": "arrow-left-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "下一页",
+        "score": 95,
+        "who": "arrow-right-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "首页",
+        "score": 95,
+        "who": "home-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "菜单",
+        "score": 50,
+        "who": "more-outlined",
+        "level": "弱"
+      },
+      {
+        "q": "展开",
+        "score": 95,
+        "who": "arrow-down-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "收起",
+        "score": 95,
+        "who": "arrow-up-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "侧边栏",
+        "score": 50,
+        "who": "menu-fold-outlined",
+        "level": "弱"
+      },
+      {
+        "q": "面包屑",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "跳转",
+        "score": 95,
+        "who": "link-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "外链",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "回到顶部",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      }
+    ],
+    "状态与反馈": [
+      {
+        "q": "成功",
+        "score": 95,
+        "who": "success-filled",
+        "level": "OK"
+      },
+      {
+        "q": "失败",
+        "score": 95,
+        "who": "error-filled",
+        "level": "OK"
+      },
+      {
+        "q": "警告",
+        "score": 95,
+        "who": "alert-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "错误",
+        "score": 95,
+        "who": "error-filled",
+        "level": "OK"
+      },
+      {
+        "q": "提示",
+        "score": 95,
+        "who": "info-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "加载中",
+        "score": 50,
+        "who": "loading-outlined",
+        "level": "弱"
+      },
+      {
+        "q": "空状态",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "进行中",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "已完成",
+        "score": 50,
+        "who": "success-filled",
+        "level": "弱"
+      },
+      {
+        "q": "待处理",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "暂停",
+        "score": 95,
+        "who": "pause-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "进行",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "成功率高",
+        "score": 50,
+        "who": "success-filled",
+        "level": "弱"
+      },
+      {
+        "q": "异常",
+        "score": 95,
+        "who": "error-filled",
+        "level": "OK"
+      }
+    ],
+    "身份与权限": [
+      {
+        "q": "用户",
+        "score": 95,
+        "who": "user-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "头像",
+        "score": 95,
+        "who": "user-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "团队",
+        "score": 95,
+        "who": "user-group-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "成员",
+        "score": 95,
+        "who": "user-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "角色",
+        "score": 95,
+        "who": "user-permission-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "权限",
+        "score": 95,
+        "who": "user-permission-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "管理员",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "访客",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "登录",
+        "score": 95,
+        "who": "lock-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "退出",
+        "score": 50,
+        "who": "logout-outlined",
+        "level": "弱"
+      },
+      {
+        "q": "注册",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "密码",
+        "score": 95,
+        "who": "lock-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "指纹",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "人脸",
+        "score": 95,
+        "who": "face-recognition-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "二次验证",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "单点登录",
+        "score": 50,
+        "who": "lock-outlined",
+        "level": "弱"
+      }
+    ],
+    "数据与图表": [
+      {
+        "q": "表格",
+        "score": 95,
+        "who": "excel-spreadsheet-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "图表",
+        "score": 95,
+        "who": "pie-chart-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "折线图",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "柱状图",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "饼图",
+        "score": 95,
+        "who": "pie-chart-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "仪表盘",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "看板",
+        "score": 95,
+        "who": "big-screen-dashboard-filled",
+        "level": "OK"
+      },
+      {
+        "q": "大屏",
+        "score": 95,
+        "who": "big-screen-dashboard-filled",
+        "level": "OK"
+      },
+      {
+        "q": "趋势",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "同比增长",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "指标",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "报表",
+        "score": 95,
+        "who": "report-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "数据源",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "数据库",
+        "score": 95,
+        "who": "database-filled",
+        "level": "OK"
+      },
+      {
+        "q": "数据仓库",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "埋点",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "实时",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "监控",
+        "score": 95,
+        "who": "monitoring-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "告警",
+        "score": 95,
+        "who": "alert-filled",
+        "level": "OK"
+      }
+    ],
+    "AI 与智能": [
+      {
+        "q": "AI",
+        "score": 95,
+        "who": "smart-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "智能",
+        "score": 95,
+        "who": "smart-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "对话",
+        "score": 95,
+        "who": "message-filled",
+        "level": "OK"
+      },
+      {
+        "q": "提示词",
+        "score": 50,
+        "who": "info-outlined",
+        "level": "弱"
+      },
+      {
+        "q": "模型",
+        "score": 95,
+        "who": "algorithm-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "训练",
+        "score": 95,
+        "who": "model-training-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "推理",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "向量",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "知识库",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "Agent",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "工作流",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "自动化",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "推理中",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "生成",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "语音",
+        "score": 50,
+        "who": "text-to-speech-outlined",
+        "level": "弱"
+      },
+      {
+        "q": "翻译",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "识别",
+        "score": 50,
+        "who": "face-recognition-outlined",
+        "level": "弱"
+      },
+      {
+        "q": "推荐",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      }
+    ],
+    "文件与媒体": [
+      {
+        "q": "文件",
+        "score": 95,
+        "who": "document-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "文件夹",
+        "score": 95,
+        "who": "folder-close-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "文档",
+        "score": 95,
+        "who": "document-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "图片",
+        "score": 95,
+        "who": "picture-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "视频",
+        "score": 95,
+        "who": "video-fill--filled",
+        "level": "OK"
+      },
+      {
+        "q": "音频",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "压缩包",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "PDF",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "Excel",
+        "score": 95,
+        "who": "excel-spreadsheet-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "Word",
+        "score": 55,
+        "who": "lock-outlined (alias:password)",
+        "level": "弱"
+      },
+      {
+        "q": "PPT",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "代码",
+        "score": 95,
+        "who": "code-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "附件",
+        "score": 95,
+        "who": "attachment-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "预览",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "截图",
+        "score": 95,
+        "who": "screenshot-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "录屏",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "播放",
+        "score": 95,
+        "who": "play-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "暂停播放",
+        "score": 50,
+        "who": "pause-outlined",
+        "level": "弱"
+      },
+      {
+        "q": "音量",
+        "score": 95,
+        "who": "volume-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "字幕",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      }
+    ],
+    "设备与通讯": [
+      {
+        "q": "手机",
+        "score": 95,
+        "who": "phone-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "电脑",
+        "score": 50,
+        "who": "electricity-outlined",
+        "level": "弱"
+      },
+      {
+        "q": "平板",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "摄像头",
+        "score": 95,
+        "who": "camera-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "麦克风",
+        "score": 95,
+        "who": "mic-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "扬声器",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "耳机",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "打印机",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "网络",
+        "score": 50,
+        "who": "network-detection-outlined",
+        "level": "弱"
+      },
+      {
+        "q": "WiFi",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "蓝牙",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "服务器",
+        "score": 95,
+        "who": "server-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "云",
+        "score": 50,
+        "who": "yunyan-logo-outlined",
+        "level": "弱"
+      },
+      {
+        "q": "部署",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "容器",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "终端",
+        "score": 50,
+        "who": "IoT-device-outlined",
+        "level": "弱"
+      },
+      {
+        "q": "API",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "接口",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "密钥",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "证书",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      }
+    ],
+    "时间与日程": [
+      {
+        "q": "日历",
+        "score": 95,
+        "who": "calendar-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "时间",
+        "score": 95,
+        "who": "clock-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "时钟",
+        "score": 95,
+        "who": "clock-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "提醒",
+        "score": 95,
+        "who": "notification-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "闹钟",
+        "score": 95,
+        "who": "clock-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "截止日期",
+        "score": 50,
+        "who": "calendar-outlined",
+        "level": "弱"
+      },
+      {
+        "q": "排期",
+        "score": 95,
+        "who": "calendar-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "倒计时",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "历史",
+        "score": 95,
+        "who": "clock-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "自动保存",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "定时任务",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      }
+    ],
+    "商务与金融": [
+      {
+        "q": "订单",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "购物车",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "支付",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "钱包",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "发票",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "优惠券",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "会员",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "价格",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "折扣",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "退款",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "物流",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "库存",
+        "score": 50,
+        "who": "inventory-management-outlined",
+        "level": "弱"
+      },
+      {
+        "q": "商品",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "客户",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "合同",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "结算",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      }
+    ],
+    "协作与沟通": [
+      {
+        "q": "评论",
+        "score": 95,
+        "who": "message-filled",
+        "level": "OK"
+      },
+      {
+        "q": "点赞",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "收藏",
+        "score": 95,
+        "who": "favorite-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "标记",
+        "score": 95,
+        "who": "tag-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "@提及",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "消息",
+        "score": 95,
+        "who": "message-filled",
+        "level": "OK"
+      },
+      {
+        "q": "通知",
+        "score": 95,
+        "who": "notification-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "邮件",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "电话",
+        "score": 50,
+        "who": "electricity-outlined",
+        "level": "弱"
+      },
+      {
+        "q": "群聊",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "转发",
+        "score": 95,
+        "who": "share-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "回复",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "已读",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "未读",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "置顶",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "关注",
+        "score": 95,
+        "who": "favorite-outlined",
+        "level": "OK"
+      }
+    ],
+    "设置与系统": [
+      {
+        "q": "设置",
+        "score": 95,
+        "who": "settings-filled",
+        "level": "OK"
+      },
+      {
+        "q": "偏好",
+        "score": 95,
+        "who": "settings-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "主题",
+        "score": 50,
+        "who": "theme-filled",
+        "level": "弱"
+      },
+      {
+        "q": "深色模式",
+        "score": 95,
+        "who": "dark-mode-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "语言",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "字体",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "布局",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "快捷键",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "帮助",
+        "score": 95,
+        "who": "help-circle-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "反馈",
+        "score": 95,
+        "who": "feedback-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "版本",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "更新",
+        "score": 95,
+        "who": "version-update-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "日志",
+        "score": 95,
+        "who": "log-outlined",
+        "level": "OK"
+      },
+      {
+        "q": "审计",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "备份",
+        "score": 0,
+        "who": null,
+        "level": "缺"
+      },
+      {
+        "q": "恢复",
+        "score": 95,
+        "who": "redo-outlined",
+        "level": "OK"
+      }
+    ]
+  }
+}
