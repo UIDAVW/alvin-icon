@@ -2,3 +2,5 @@ _src/
 node_modules/
 preview/_check.js
 dist/selfcheck.json
+_npx-test/
+dist/verify-online.json

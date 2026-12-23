@@ -184,6 +184,28 @@ at('get_icon_set_info 返回版本信息', async () => {
   return `${r.total} 图标 / ${r.aliases} 别名 / ${r.lastModifiedISO.slice(0, 19)}`;
 });
 
+// ---------- 3.5 分发配置静态校验（防回归） ----------
+t('默认仓库已内置（零配置走公网）', () => {
+  const src = fs.readFileSync(path.join(ROOT, 'mcp', 'server.mjs'), 'utf8');
+  assert(/ALVIN_ICON_REPO \|\| 'UIDAVW\/alvin-icon'/.test(src), '默认 REPO 未内置，同事装了也只会用旧快照');
+  return "ALVIN_ICON_REPO || 'UIDAVW/alvin-icon'";
+});
+
+t('四条 CDN 回退地址齐全', () => {
+  const src = fs.readFileSync(path.join(ROOT, 'mcp', 'server.mjs'), 'utf8');
+  const hosts = ['gcore.jsdelivr.net', 'cdn.jsdelivr.net', 'fastly.jsdelivr.net', 'raw.githubusercontent.com'];
+  const miss = hosts.filter(h => !src.includes(h));
+  assert(!miss.length, '缺少：' + miss.join(', '));
+  return hosts.length + ' 条';
+});
+
+t('规则文件地址可用（无占位符）', () => {
+  const md = fs.readFileSync(path.join(ROOT, 'rules', 'alvin-icon.mdc'), 'utf8');
+  assert(!md.includes('<你的'), '规则里还留着占位符');
+  assert(md.includes('UIDAVW/alvin-icon'), '规则里没有真实仓库地址');
+  return 'OK';
+});
+
 // ---------- 4. 检索命中率抽样（20 个高频词） ----------
 at('20 个高频词检索命中率 ≥ 90%', async () => {
   const cases = [

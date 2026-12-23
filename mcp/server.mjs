@@ -12,6 +12,17 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 const BUNDLED = path.resolve(HERE, '..', 'dist', 'icons.json');
 
 const REMOTE_URL = process.env.ALVIN_ICON_URL || '';
+// 多源回退：任何一条通道活着就能取到数据（国内 jsDelivr 主域名常不可达，故 gcore 优先）
+const REMOTE_URLS = (process.env.ALVIN_ICON_URLS || REMOTE_URL || '')
+  .split(',').map(s => s.trim()).filter(Boolean);
+const CDN_ORDER = [
+  'https://gcore.jsdelivr.net/gh/{repo}@main/dist/icons.json',
+  'https://cdn.jsdelivr.net/gh/{repo}@main/dist/icons.json',
+  'https://fastly.jsdelivr.net/gh/{repo}@main/dist/icons.json',
+  'https://raw.githubusercontent.com/{repo}/main/dist/icons.json'
+];
+// 默认仓库：零配置也走公网取最新，网络不通才回退包内快照
+const REPO = process.env.ALVIN_ICON_REPO || 'UIDAVW/alvin-icon';
 const LOCAL_FILE = process.env.ALVIN_ICON_FILE || '';
 const TTL = 5 * 60 * 1000;
 const SERVER_INFO = { name: 'alvin-icon', version: '1.0.0' };
@@ -32,16 +43,23 @@ async function loadData(force = false) {
   let d = tryFile(LOCAL_FILE);
   if (d) { cache = { data: d, at: now, source: 'local-file' }; return d; }
 
-  // 2) 远程（带时间戳绕缓存）
-  if (REMOTE_URL) {
+  // 2) 远程（多源依次尝试，带时间戳绕缓存）
+  const urls = REMOTE_URLS.length
+    ? REMOTE_URLS
+    : (REPO ? CDN_ORDER.map(t => t.replace('{repo}', REPO)) : []);
+
+  for (const base of urls) {
     try {
-      const url = REMOTE_URL + (REMOTE_URL.includes('?') ? '&' : '?') + 't=' + now;
-      const res = await fetch(url, { signal: AbortSignal.timeout(8000) });
+      const url = base + (base.includes('?') ? '&' : '?') + 't=' + now;
+      const res = await fetch(url, { signal: AbortSignal.timeout(6000) });
       if (res.ok) {
         d = await res.json();
-        if (d && d.icons) { cache = { data: d, at: now, source: 'remote' }; return d; }
+        if (d && d.icons) {
+          cache = { data: d, at: now, source: new URL(base).host };
+          return d;
+        }
       }
-    } catch { /* 落到内置 */ }
+    } catch { /* 下一个源 */ }
   }
 
   // 3) 内置兜底

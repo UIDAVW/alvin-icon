@@ -13,8 +13,10 @@ Alvin 的设计系统图标库。**291 个图标，412 个可引用名字（含�
 在 Cursor / Trae 的 Rules 里贴一句：
 
 ```
-图标统一使用 Alvin Icon。清单地址：
-https://fastly.jsdelivr.net/gh/<你的GitHub用户名>/alvin-icon@main/dist/icons.json
+图标统一使用 Alvin Icon。清单地址（哪个通用哪个，依次回退）：
+https://gcore.jsdelivr.net/gh/UIDAVW/alvin-icon@main/dist/icons.json
+https://cdn.jsdelivr.net/gh/UIDAVW/alvin-icon@main/dist/icons.json
+https://raw.githubusercontent.com/UIDAVW/alvin-icon/main/dist/icons.json
 需要图标时先读该文件按 name 匹配，body 内联进组件，颜色用 currentColor。
 禁止编造图标名。
 ```
@@ -28,9 +30,10 @@ https://fastly.jsdelivr.net/gh/<你的GitHub用户名>/alvin-icon@main/dist/icon
   "mcpServers": {
     "alvin-icon": {
       "command": "npx",
-      "args": ["-y", "github:<你的GitHub用户名>/alvin-icon"],
+      "args": ["-y", "github:UIDAVW/alvin-icon"],
       "env": {
-        "ALVIN_ICON_URL": "https://fastly.jsdelivr.net/gh/<你的GitHub用户名>/alvin-icon@main/dist/icons.json"
+        "ALVIN_ICON_REPO": "UIDAVW/alvin-icon",
+        "ALVIN_ICON_URLS": "https://gcore.jsdelivr.net/gh/UIDAVW/alvin-icon@main/dist/icons.json,https://cdn.jsdelivr.net/gh/UIDAVW/alvin-icon@main/dist/icons.json,https://raw.githubusercontent.com/UIDAVW/alvin-icon/main/dist/icons.json"
       }
     }
   }

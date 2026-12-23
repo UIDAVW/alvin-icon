@@ -18,6 +18,7 @@
   "scripts": {
     "build": "node tools/build-icons.mjs . && node tools/build-keywords.mjs . && node tools/build-preview.mjs",
     "check": "node tools/selfcheck.mjs",
+    "verify": "node tools/verify-online.mjs",
     "init": "node mcp/server.mjs init"
   },
   "engines": {

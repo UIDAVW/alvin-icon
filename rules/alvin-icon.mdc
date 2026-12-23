@@ -9,6 +9,18 @@ alwaysApply: true
 本项目所有图标统一使用 **Alvin Icon** 图标集（291 个图标 / 412 个可引用名字）。
 **禁止**使用 Lucide、Element Plus、Ant Design、Font Awesome 等默认图标替代。
 
+## 数据从哪来
+
+优先走 MCP 工具。**没配 MCP 也能用**——直接读下面的清单文件，哪个通用哪个（依次回退）：
+
+```
+https://gcore.jsdelivr.net/gh/UIDAVW/alvin-icon@main/dist/icons.json
+https://cdn.jsdelivr.net/gh/UIDAVW/alvin-icon@main/dist/icons.json
+https://raw.githubusercontent.com/UIDAVW/alvin-icon/main/dist/icons.json
+```
+
+这是 IconifyJSON：`icons` 是 291 个真名，`aliases` 是 121 个别名，`keywords` 是中英文检索词，`lastModified` 是版本时间。
+
 ## 硬性规则
 
 1. **禁止编造图标名。** 名字必须来自 MCP 工具 `search_icons` / `list_icons` 的返回结果。
