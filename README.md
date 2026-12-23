@@ -56,8 +56,11 @@ npx alvin-icon init
 
 ## 我想看图标长什么样
 
-`index.html` 就是图标浏览器：搜索、分组、点开看 16/24/32/48 四种尺寸、一键复制名字和 SVG、明暗两套背景检查。
-本地直接双击打开即可，无依赖、无外链。
+**直接开这个网址，不用下载任何东西：**
+https://uidavw.github.io/alvin-icon/
+
+搜索、分组、点开看 16/24/32/48 四种尺寸、一键复制名字和 SVG、明暗两套背景检查。
+也可以本地双击 `index.html`，效果一样，无依赖无外链。
 
 ---
 
@@ -69,7 +72,8 @@ npx alvin-icon init
 
 ```bash
 npm run build     # 抽 SVG → 建 icons.json → 补关键词 → 重生成网页
-npm run check     # 19 项自检，必须全绿
+npm run check     # 23 项离线自检，必须全绿
+npm run verify    # 12 项线上实测，必须全绿（真的从公网拉一次）
 git add -A && git commit -m "update icons" && git push
 ```
 
@@ -88,7 +92,16 @@ rules/alvin-icon.mdc   Cursor 规则文件
 index.html             图标浏览器（单文件）
 tools/                 构建与自检脚本
 src/curated.json       人工维护的别名和关键词（**要改语义就改这里**）
+tools/verify-online.mjs 线上实测：真的从公网拉一次，验证同事那边能跑通
 ```
+
+**三个地址记一下：**
+
+| 用途 | 地址 |
+|---|---|
+| 看图标 | https://uidavw.github.io/alvin-icon/ |
+| AI 读清单 | https://gcore.jsdelivr.net/gh/UIDAVW/alvin-icon@main/dist/icons.json |
+| 源码 | https://github.com/UIDAVW/alvin-icon |
 
 ---
 

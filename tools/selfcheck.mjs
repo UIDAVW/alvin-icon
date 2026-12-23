@@ -206,6 +206,25 @@ t('规则文件地址可用（无占位符）', () => {
   return 'OK';
 });
 
+// init 真跑一遍：同事落地时 AI 读到的就是这份
+at('init 产出规则带 frontmatter 与公网地址', async () => {
+  const os = await import('node:os');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'alvin-init-'));
+  await new Promise((resolve, reject) => {
+    const p = spawn(process.execPath, [path.join(ROOT, 'mcp', 'server.mjs'), 'init'], { cwd: dir, stdio: 'ignore' });
+    p.on('exit', c => c === 0 ? resolve() : reject(new Error('init 退出码 ' + c)));
+  });
+  const mdc = fs.readFileSync(path.join(dir, '.cursor', 'rules', 'alvin-icon.mdc'), 'utf8');
+  const claude = fs.readFileSync(path.join(dir, 'CLAUDE.md'), 'utf8');
+  assert(/^---\r?\ndescription:/.test(mdc), '.mdc 缺 frontmatter，Cursor 不会自动生效');
+  assert(mdc.includes('alwaysApply: true'), '.mdc 缺 alwaysApply');
+  assert(mdc.includes('jsdelivr.net'), '.mdc 里没有公网清单地址');
+  assert(!/^---/.test(claude), 'CLAUDE.md 不该带 frontmatter');
+  assert(claude.includes('alvin-icon') || claude.includes('Alvin Icon'), 'CLAUDE.md 内容不对');
+  fs.rmSync(dir, { recursive: true, force: true });
+  return `.mdc ${mdc.length}B / CLAUDE.md ${claude.length}B`;
+});
+
 // ---------- 4. 检索命中率抽样（20 个高频词） ----------
 at('20 个高频词检索命中率 ≥ 90%', async () => {
   const cases = [

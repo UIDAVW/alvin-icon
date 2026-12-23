@@ -289,15 +289,29 @@ const RULE_BODY = `# 图标使用规则（Alvin Icon）
 默认 24px。小号 16px、大号 32px。线条图标请勿低于 16px，否则会糊。
 `;
 
+// 规则内容：优先读随包发布的 rules/alvin-icon.mdc（唯一真相源），缺失才用内置兜底
+function ruleText() {
+  const p = path.resolve(HERE, '..', 'rules', 'alvin-icon.mdc');
+  try {
+    const s = fs.readFileSync(p, 'utf8').trim();
+    if (s.includes('alwaysApply')) return s;
+  } catch {}
+  return '---\ndescription: Alvin Icon 图标集使用规则\nglobs:\nalwaysApply: true\n---\n\n' + RULE_BODY;
+}
+
+// Cursor 的 .mdc 要 frontmatter；CLAUDE.md 不要
+const stripFront = (s) => s.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n/, '').trim();
+
 async function main() {
   const arg = process.argv[2];
 
   if (arg === 'init') {
+    const rule = ruleText();
     const target = path.resolve(process.cwd(), '.cursor', 'rules');
     fs.mkdirSync(target, { recursive: true });
     const f = path.join(target, 'alvin-icon.mdc');
-    fs.writeFileSync(f, RULE_BODY, 'utf8');
-    fs.writeFileSync(path.resolve(process.cwd(), 'CLAUDE.md'), RULE_BODY, 'utf8');
+    fs.writeFileSync(f, rule + '\n', 'utf8');
+    fs.writeFileSync(path.resolve(process.cwd(), 'CLAUDE.md'), stripFront(rule) + '\n', 'utf8');
     console.log('已写入规则：\n  ' + f + '\n  ' + path.resolve(process.cwd(), 'CLAUDE.md'));
     return;
   }
